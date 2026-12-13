@@ -1,5 +1,7 @@
 # MH370 radar records: a screen against stated Boeing 777 assumptions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160119.svg)](https://doi.org/10.5281/zenodo.25160119)
+
 Status: version 2.1. Three rounds of blind clean-room referee review: R1 and R2 REVISE, R3 ACCEPT with two
 copy edits (applied). The reports and a one-line response per item are in `referee/`.
 

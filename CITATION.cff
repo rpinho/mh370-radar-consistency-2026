@@ -7,6 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0006-2744-2599"
 date-released: 2026-12-13
 version: "2.1.0"
+doi: "10.5281/zenodo.25160119"
 license: CC-BY-4.0
 repository-code: "https://github.com/rpinho/mh370-radar-consistency-2026"
 keywords:
