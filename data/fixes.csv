@@ -1,0 +1,41 @@
+id,time_utc,kind,source_document,source_page,published_description,nominal_lat,nominal_lon,altitude_ft,ground_speed_kt,heading_deg,used_in
+A1,16:42:31,position,Ashton et al. 2015 J. Navigation 68(1),article p. 20 Table 9,example reconstructed position 2.8 N 101.7 E (not an independent ACARS fix),2.8,101.7,,,,S1 C3
+A2,16:55:53,position,Ashton et al. 2015,article p. 20 Table 9,example reconstructed position 4.0 N 102.2 E (not an independent ACARS fix),4.0,102.2,,,,S1 C3
+A3,17:07:19,position,Ashton et al. 2015,article p. 20 Table 9,example reconstructed position 5.3 N 102.8 E (not an independent ACARS fix),5.3,102.8,,,,S1 C3
+T1,17:19:26,position,SIR 2018,PDF p. 51 (report p. 5) Fig 1.1A,8.6 nm to waypoint IGARI (Fig 1.1A annotation timed at an ATC instruction; not shown to be a measured SSR plot),6.807422,103.522808,,,,S1 C3
+T2,17:20:31,position,SIR 2018,PDF p. 48 (report p. 2) section 1.1.1,passed through waypoint IGARI (radar recording),6.936667,103.585000,,,,S1 C3
+T3,17:21:13,position,SIR 2018,PDF p. 51 (report p. 5) Fig 1.1A,3.2 nm after passing IGARI; time of last SSR position symbol (Mode S symbol lost 17:20:36); direction not stated,6.989964,103.585000,,,,S1
+M1,17:52:31,position,SIR 2018,PDF p. 50 (report p. 4) section 1.1.3,military: 10 nm south of Penang Island; heading 261; 525 kt; 44700 ft,5.118196,100.287472,44700,525,261,S1 S6 S7 S8
+C1,17:52:35,position,SIR 2018,PDF p. 55 (report p. 9) Fig 1.1C,civil P3426 dropped 17:52:35 (coasting from 17:52:25); approximately 6 nm south of Penang; origin taken as VOR VPG (assumption),5.179706,100.260389,,,,S8
+M2,18:01:59,position,SIR 2018,PDF p. 50 (report p. 4) section 1.1.3,military: area of Pulau Perak; heading 022; 492 kt; 4800 ft,5.68056,98.94083,4800,492,22,S1 S6 S7
+M3,18:22:12,position,SIR 2018,PDF p. 52 (report p. 6) for the position; PDF p. 50 for the 285 deg heading over 18:15:25-18:22:12; PDF p. 54 Fig 1.1B for 516 kt and 29500 ft,military: 10 nm after waypoint MEKAR (N571),6.577708,96.340815,29500,516,285,S1 S8 S10
+M3n,18:22:12,position,SIR 2018,PDF p. 328 (printed p. 282) and Fig 1.1C PDF p. 55,about 10 nm north of MEKAR (literal due north),6.670454,96.491100,,,,S1-variant S8 S10
+M3b,18:22:12,position,SIR 2018,"PDF p. 50 (report p. 4) section 1.1.3, text before the Fig 1.1A page (p. 51), following a text reference to that figure",about 195 nm from Butterworth; epoch ambiguous (18:15:25-18:22:12 paragraph); placed on VAMPI-MEKAR leg of N571,6.286385,97.232159,,,,S1-variant S8 S10 posthoc
+M3c,18:22:12,position (digitised),DSTG 2016 (Davey et al.),PDF p. 33 (book p. 20) Fig 4.1,west end of military track (digitised; affine fit on 8 towns; extrapolated; sigma 2.31 nm),6.613045,96.327950,,,,S1-variant S8 S10
+M3d,18:22:12,position (digitised),DSTG 2016 (Davey et al.),PDF p. 35 (book p. 22) Fig 4.3,west end of white military track (digitised; 2-point similarity fit; sigma 2.31 nm assumed),6.591601,96.319861,,,,S1-variant S8 S10
+B01,17:21:13,blip,SIR 2018,PDF p. 54 (report p. 8) Fig 1.1B,military blip,,,31150,451,,S2-S5; speed field read as ground speed (inference)
+B02,17:24:57,blip,SIR 2018,PDF p. 54 Fig 1.1B; heading PDF p. 50,military blip; heading 273 from PDF p. 50 (time imputed: text gives no time for 273),,,31150,451,273,S2-S6; speed field read as ground speed (inference)
+B03,17:37:35,blip,SIR 2018,PDF p. 54 Fig 1.1B,military blip,,,39116,529,,S2-S5; speed field read as ground speed (inference)
+B04,17:37:59,blip,SIR 2018,PDF p. 54 Fig 1.1B; heading PDF p. 50,military blip; heading 239,,,24450,532,239,S2-S6; speed field read as ground speed (inference)
+B05,17:45:00,blip,SIR 2018,PDF p. 54 Fig 1.1B,military blip,,,47500,571,,S2-S5; speed field read as ground speed (inference)
+B06,17:52:31,blip,SIR 2018,PDF p. 54 Fig 1.1B,military blip (same as M1),,,44700,525,261,S2-S6; speed field read as ground speed (inference)
+B07,17:54:52,blip,SIR 2018,PDF p. 54 Fig 1.1B,military blip,,,36700,501,,S2-S5; speed field read as ground speed (inference)
+B08,18:00:59,blip,SIR 2018,PDF p. 54 Fig 1.1B,military blip,,,58200,589,,S2-S5; speed field read as ground speed (inference)
+B09,18:01:59,blip,SIR 2018,PDF p. 54 Fig 1.1B; heading PDF p. 50,military blip (same as M2),,,4800,492,22,S2-S6; speed field read as ground speed (inference)
+B10,18:03:09,blip,SIR 2018,PDF p. 54 Fig 1.1B; loss PDF p. 50,military blip; target disappeared,,,4800,500,,S2-S5; speed field read as ground speed (inference)
+B11,18:15:25,blip,SIR 2018,PDF p. 54 Fig 1.1B; reappearance PDF p. 50,military blip; target reappeared,,,29500,516,,S2-S5; speed field read as ground speed (inference)
+B12,18:22:12,blip,SIR 2018,PDF p. 54 Fig 1.1B; heading PDF p. 50,military blip (same as M3); heading 285 stated for 18:15:25-18:22:12,,,29500,516,285,S2-S6; speed field read as ground speed (inference)
+K1,17:30:33.14,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1778 (x=1074 y=174 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K2,17:32:39.00,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1778 (x=993 y=247 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K3,17:34:44.79,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1778 (x=908 y=318 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K4,17:36:50.32,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1778 (x=808 y=367 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K5,17:38:55.00,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1793 (x=688 y=440 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K6,17:41:00.82,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1793 (x=589 y=503 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+K7,17:43:06.89,civil PSR plot point (pixels),SIR 2018,PDF p. 58 (report p. 12) Fig 1.1F,"label P1793 (x=486 y=570 px; 300 dpi render cropped to PDF points 120,200-400,380)",,,,,,S9
+G1,16:58:43.48,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track MAS370 A2157; 4-digit field 0471; the separate 5-digit field (00350 or 00313) is not used,,,,471,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G2,17:07:08.2x,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track MAS370 A2157; 4-digit field 0467 (time .28 or .26); the separate 5-digit field (00350 or 00313) is not used,,,,467,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G3,17:19:45.48,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track MAS370 A2157; 4-digit field 0473; the separate 5-digit field (00350 or 00313) is not used,,,,473,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G4,17:30:37.02,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track P1778; 4-digit field 0476,,,,476,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G5,17:38:56.90,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track P1793; 4-digit field 0501,,,,501,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G6,17:47:01.62,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track P1805; 4-digit field 059x (0590 or 0594),,,,,,descriptive only (no georeferenced position; field read as ground speed is an inference)
+G7,17:51:44.38,civil RDP label (no position),SIR 2018,PDF p. 59 (report p. 13) Fig 1.1G,track P1812; 4-digit field 060x (0601 or 0607),,,,,,descriptive only (no georeferenced position; field read as ground speed is an inference)

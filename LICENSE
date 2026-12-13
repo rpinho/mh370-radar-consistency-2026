@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text and tables in this repository are licensed under the Creative Commons
+Attribution 4.0 International License. To view a copy of this license, visit
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material for any purpose, including commercially, provided you give
+appropriate credit, provide a link to the license, and indicate if changes were made.
+
+Third-party sources are not covered by this license and are not redistributed here. The extracted values in
+data/fixes.csv and the constants in code/ are facts taken from, and credited to:
+- Malaysian ICAO Annex 13 Safety Investigation Team for MH370, Safety Investigation Report MH370/01/2018
+  (Ministry of Transport Malaysia, 2018);
+- S. Davey, N. Gordon, I. Holland, M. Rutten, J. Williams, Bayesian Methods in the Search for MH370,
+  SpringerBriefs (Commonwealth of Australia, 2016; CC BY-NC 4.0);
+- C. Ashton, A. Shuster Bruce, G. Colledge, M. Dickinson, "The Search for MH370", Journal of Navigation
+  68(1), 2015 (open access);
+- the Malaysian eAIP (CAAM), EASA TCDS IM.A.003, and English Wikipedia (coordinates; CC BY-SA 4.0).
+See SOURCES.md for URLs and hashes.

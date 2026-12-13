@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "MH370 radar records: a screen against stated Boeing 777 assumptions"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+date-released: 2026-12-13
+version: "2.1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mh370-radar-consistency-2026"
+keywords:
+  - MH370
+  - radar
+  - kinematics
+  - sensitivity study
+  - Inmarsat BTO
