@@ -12,6 +12,8 @@ An independent citation audit found that PRIOR_ART.md misdescribed one source. I
   be the Malaysian military track. Its ±2,000 ft is the stated precision of a vertical profile they infer from radar
   coverage geometry. The entry now gives the authors, version and date, and the actual reason it is not used: the dataset
   has no recorded heights or speeds after IGARI, so it has no values to compare with the SIR and DSTG records screened here.
+- After a blind review of this correction, the entry also says the dataset has no time stamps: the authors call their
+  time labels "a theoretical exercise".
 
 No code, data or result changed.
 
