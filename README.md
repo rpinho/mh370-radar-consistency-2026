@@ -2,7 +2,20 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160119.svg)](https://doi.org/10.5281/zenodo.25160119)
 
-Status: version 2.1. Three rounds of blind clean-room referee review: R1 and R2 REVISE, R3 ACCEPT with two
+## Corrections (v2.2, 2026-12-14)
+
+An independent citation audit found that PRIOR_ART.md misdescribed one source. I read the report and fixed the entry:
+
+- The mh370-caption.net report (Marchand, trise5631 and Blelly, v1.a, April 2024) was described as an analysis of a
+  Kuala Lumpur radar, a different sensor from the military radar. That is wrong. "KLumpur LSTRP" means Kuala Lumpur to the
+  last radar point at 18:22:12, and the report analyses the Geoscience Australia digital track, which its authors judge to
+  be the Malaysian military track. Its ±2,000 ft is the stated precision of a vertical profile they infer from radar
+  coverage geometry. The entry now gives the authors, version and date, and the actual reason it is not used: the dataset
+  has no recorded heights or speeds after IGARI, so it has no values to compare with the SIR and DSTG records screened here.
+
+No code, data or result changed.
+
+Status: version 2.2 (citation correction only, see above). Three rounds of blind clean-room referee review: R1 and R2 REVISE, R3 ACCEPT with two
 copy edits (applied). The reports and a one-line response per item are in `referee/`.
 
 ## Question
